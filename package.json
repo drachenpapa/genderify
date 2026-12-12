@@ -62,7 +62,7 @@
     "typescript": "5.9.3",
     "webpack": "5.113.0",
     "webpack-cli": "7.3.3",
-    "webpack-dev-server": "6.1.0"
+    "webpack-dev-server": "6.2.1"
   },
   "prettier": "office-addin-prettier-config",
   "engines": {
