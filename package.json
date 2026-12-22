@@ -69,7 +69,7 @@
     "node": ">=24"
   },
   "overrides": {
-    "@azure/msal-node": "7.2.4",
+    "@azure/msal-node": "7.2.5",
     "glob": "15.0.8",
     "minimatch@>=7": "11.0.10",
     "tmp": ">=0.2.4",
